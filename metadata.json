@@ -1,0 +1,5 @@
+{
+  "name": "Daily Brew - Coffee Recommender",
+  "description": "A smart coffee recommendation app that suggests the perfect single-origin bean based on your mood, weather, and daily tasks using Gemini AI.",
+  "requestFramePermissions": []
+}
